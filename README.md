@@ -1,4 +1,4 @@
-# Inventory Manager (Ellatech Take-Home Exercise)
+# Inventory Manager (Ellatech Exercise)
 
 A sleek, modern React Native application built with **Expo**, **NativeWind**, and **Lucide Icons** for managing users, products, and inventory stock levels.
 
